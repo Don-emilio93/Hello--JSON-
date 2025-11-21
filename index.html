@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Hello JSON!</title>
+    </head>
+    <body>
+        <h1>User Info</h1>
+        <p id="name"></p>
+        <p id="age"></p>
+
+        <script>
+            const jsonString = '{"name":"Mogens","age":68}'
+            const nameElement = document.querySelector("#name")
+const ageElement = document.querySelector("#age")
+
+const user = JSON.parse(jsonString)
+
+nameElement.textContent = user.name
+ageElement.textContent = user.age
+        </script>
+    </body>
+</html>
